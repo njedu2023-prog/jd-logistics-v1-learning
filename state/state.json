@@ -1,7 +1,7 @@
 {
   "model_version": "V1.0",
   "symbol": "02618.HK",
-  "updated_at_bjt": "2026-12-08T07:59:05+0800",
+  "updated_at_bjt": "2026-12-09T06:01:35+0800",
   "sigma_ewma_1m_ann": 0.2662,
   "mu_daily": -0.000702,
   "return_samples": 216
