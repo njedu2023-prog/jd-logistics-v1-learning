@@ -1,22 +1,8 @@
 name: JD Logistics V1.0 Executor
 
 on:
-  schedule:
-    # 北京时间 周一~周五 18:35（UTC 10:35）
-    - cron: "35 10 * * 1-5"
+  # Automatic runs paused 2026-12-28. Manual dispatch retained.
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    # 关键：忽略本工作流会生成/更新的产物路径，避免自触发死循环
-    paths-ignore:
-      - ".github/workflows/**"
-      - "evaluation/**"
-      - "learning/**"
-      - "market/**"
-      - "predictions/**"
-      - "runs/**"
-      - "state/**"
-      - "report_latest.md"
 
 permissions:
   contents: write
